@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+websockets
+psycopg2-binary
+sqlalchemy
+alembic
+python-dotenv
+google-genai>=1.68.0
+requests
